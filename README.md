@@ -63,7 +63,6 @@ The application also uses a console interface and is not well detailed with a va
 In the future, the system could be improved by adding a database to save information permanently, creating a graphical user interface, adding attendance tracking and including membership plan tracking.
 
 ## Author
-LEON KIMUTAI LANGAT.
 
-**Name:** [Your Name]  
-**Student ID:** [Your Student ID]
+**Name:** [LEON KIMUTAI LANGAT.]  
+**Student ID:** [GH1046169]
